@@ -17,7 +17,7 @@
       "slug": "VerticalText",
       "name": "Vertical Text Display",
       "description": "Displays user-editable text vertically.",
-      "tags": ["Visual", "Display"]
+      "tags": ["Visual"]
     },
     {
       "slug": "TextExpander",
